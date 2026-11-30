@@ -1390,7 +1390,7 @@
     // backend call (landing traffic never loads the payment server). If the places fill first, Majid gets the
     // "step 0 is CLOSED" alert: rebuild the page closed with  bash golive.sh site-close  (the checkout is right either way).
     (function () {
-      var END = Date.parse('2026-11-30T23:59:00+03:00');
+      var END = Date.parse('2027-12-31T23:59:00+03:00');
       function closed() {
         document.querySelectorAll('[data-launch-only]').forEach(function (e) { e.parentNode.removeChild(e); });
         document.querySelectorAll('[data-closed]').forEach(function (e) { e.textContent = e.getAttribute('data-closed'); });

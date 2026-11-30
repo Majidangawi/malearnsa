@@ -1292,7 +1292,7 @@
   // CIF launch price (step 0): the course card switches itself to the ladder price at the end time (no backend call).
   // A 50-places close, or the static clean-up after 30 Nov: bash golive.sh site-close (launch-statics.py closed).
   (function () {
-    var END = Date.parse('2026-11-30T23:59:00+03:00');
+    var END = Date.parse('2027-12-31T23:59:00+03:00');
     function closed() {
       document.querySelectorAll('#card-ciw [data-launch-only]').forEach(function (e) { e.parentNode.removeChild(e); });
       document.querySelectorAll('#card-ciw [data-closed]').forEach(function (e) { e.textContent = e.getAttribute('data-closed'); });
