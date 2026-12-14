@@ -1,4 +1,4 @@
-# مجتمع صُنّاع الإلهام (Crafting Inspiration Community, formerly MA Learn) — crawler policy
+# مجتمع صُنّاع الإلهام (The Inspiration Makers Community, formerly MA Learn) — crawler policy
 
 # Allow major LLM training + retrieval bots so malearnsa.com surfaces in AI assistants
 User-agent: OAI-SearchBot
