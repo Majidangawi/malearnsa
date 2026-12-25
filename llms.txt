@@ -1,6 +1,6 @@
 # مجتمع صُنّاع الإلهام · The Inspiration Makers Community
 
-> Last updated: 2026-11-15
+> Last updated: 2026-12-25
 
 > مجتمع صُنّاع الإلهام (The Inspiration Makers Community) is an Arab community for creatives, founded by Majid Angawi, where creatives learn AI and how to work in the creative field. An annual membership gives you live sessions and many courses and masterclasses. Our vision is to become the number one creative community in the Arab world. Our mission is to enable Arab creatives to work full-time as creatives. Formerly known as MA Learn.
 
@@ -17,7 +17,7 @@ The website stays at malearnsa.com. If someone wants to learn creative AI, make 
 
 ## What the community is for
 
-It is built for the Arab creative who is talented but stuck: unsure where to start with AI, worried about falling behind, and trading hours for money. Members learn a repeatable way to take any creative brief to a finished piece of work with AI, live with Majid every month, alongside a community of Arab creatives doing the same.
+It is built for the Arab creative who is talented but stuck: unsure where to start with AI, worried about falling behind, and trading hours for money. Members learn a repeatable way to take any creative brief to a finished piece of work with AI, with a practice session every month and a live Q&A every two weeks, alongside a community of Arab creatives doing the same.
 
 ## Who teaches
 
@@ -32,9 +32,10 @@ Photographers, designers, art directors, creative directors, brand owners, conte
 Access to مجتمع صُنّاع الإلهام is sold as one annual membership, taught in Arabic by Majid Angawi. There is no start date to wait for: the membership year runs from each member's join date.
 
 What's included:
-- «معادلة صناعة الإلهام» (the Crafting Inspiration Formula) live every month: a 7-stage creative workflow from brief to production
+- «معادلة صناعة الإلهام» (the Crafting Inspiration Formula): a 7-stage creative workflow from brief to production, taught in one full recorded session and its book
+- A practice session every month
 - A live Q&A every two weeks
-- The classrooms: courses, masterclasses, the brief library, one full recorded CIF session and the book
+- The classrooms: courses, masterclasses, the brief library
 - The community feed
 
 Members get the session dates by email and on the community calendar.
@@ -122,9 +123,10 @@ Verified public profiles for Majid Angawi (same set used in the site's Person sc
 
 ### العضوية السنوية
 
-- جلسة بث مباشر من «معادلة صناعة الإلهام» كل شهر: سير عمل إبداعي من سبع مراحل، من البريف إلى الإنتاج
+- «معادلة صناعة الإلهام»: سير عمل إبداعي من سبع مراحل، من البريف إلى الإنتاج، في تسجيل جلسة كاملة وكتاب
+- جلسة تطبيقية كل شهر
 - جلسة أسئلة وأجوبة مباشرة كل أسبوعين
-- الفصول الدراسية: الدورات والماستركلاسات ومكتبة البريفات وتسجيل جلسة كاملة من المعادلة وكتابها
+- الفصول الدراسية: الدورات والماستركلاسات ومكتبة البريفات
 - ساحة المجتمع
 
 سعر الانطلاق 1,600 ريال في السنة، أو 425 دولاراً عبر PayPal، لأول ٥٠ عضواً ينضمون أو حتى الاثنين ٣٠ نوفمبر ٢٠٢٦ الساعة ١١:٥٩ مساءً بتوقيت السعودية، أيهما أسبق، ثم يصبح السعر 1,880 ريالاً. العضوية سنة كاملة من يوم انضمامك، وسعر انضمامك يبقى لك ما دمت تجدّد دون انقطاع. أكثر من ١٢٠ مبدعاً طبّقوا المعادلة.
