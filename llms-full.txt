@@ -111,12 +111,6 @@ Access to the community is sold as one annual membership.
 
 All prices in Saudi Riyal (SAR).
 
-### Creative Prompt Pack — حزمة البرومبتات الإبداعية
-- **Price:** 99 SAR
-- **Format:** Digital product, instant access
-- **What you get:** 50+ professional, ready-to-copy Midjourney prompts, organised by category — fashion, beauty, product, food, architecture, abstract
-- **Page:** https://malearnsa.com/prompt-pack/
-
 ### Beyond Lighting — أبعد من إمكانيات الإضاءة
 - **Price:** 650 SAR
 - **Format:** Self-paced recorded course
@@ -166,7 +160,7 @@ A: Arabic is the primary language of instruction. Tools like Midjourney, Higgsfi
 A: Yes. You need your own accounts for the AI tools you work with, such as Midjourney, Higgsfield and Figma Weave. The annual membership does not include tool subscriptions.
 
 **Q: How long do I have access?**
-A: The classrooms in the annual membership stay open for as long as the membership is active. Self-paced courses bought on their own (Beyond Lighting, the Prompt Pack) keep lifetime access.
+A: The classrooms in the annual membership stay open for as long as the membership is active. Self-paced courses bought on their own (such as Beyond Lighting) keep lifetime access.
 
 **Q: Is there a certificate?**
 A: Not today. A recognition from the community, earned against clear criteria, is part of its long-term direction (see "The vision").
@@ -195,7 +189,7 @@ A: You start the day you join; there is no start date to wait for. «معادل�
 ج: نعم، تحتاج إلى حسابات في الأدوات التي تعمل بها، مثل Midjourney وHiggsfield وFigma Weave؛ فالعضوية السنوية لا تشمل اشتراكات الأدوات.
 
 **س: كم مدة الوصول؟**
-ج: الفصول الدراسية في العضوية السنوية متاحة ما دامت عضويتك سارية. أما الدورات ذاتية التعلّم التي تُشترى منفردة (Beyond Lighting وحزمة البرومبتات) فيبقى الوصول إليها دائماً.
+ج: الفصول الدراسية في العضوية السنوية متاحة ما دامت عضويتك سارية. أما الدورات ذاتية التعلّم التي تُشترى منفردة (مثل Beyond Lighting) فيبقى الوصول إليها دائماً.
 
 **س: هل توجد شهادة؟**
 ج: ليس حالياً. اعتماد من المجتمع، يُكتسب وفق معايير واضحة، جزء من اتجاهه على المدى البعيد (انظر «الرؤية»).
