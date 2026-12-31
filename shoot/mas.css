@@ -1,0 +1,156 @@
+/* MA Creative Studio — base + components
+   Version 1.0.0 (approved by Majid, 2026-12-13). Imports the tokens; new pages link this file only.
+   Rules that never bend: square corners, 60 degree diagonals, no shadows, no gradients,
+   black and white first, one accent per piece. */
+@import url("tokens.css");
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--mas-ground);color:var(--mas-ink);font-family:var(--mas-font);
+  font-size:var(--mas-fs-body);font-weight:var(--mas-w-book);line-height:var(--mas-lh-body);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.mas-light,.mas-dark,[data-mas-mode]{background:var(--mas-ground);color:var(--mas-ink)}
+img,svg,video{display:block;max-width:100%}
+h1,h2,h3,h4,p,figure,ul,ol{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--mas-ink);outline-offset:3px}
+::selection{background:var(--mas-ink);color:var(--mas-ground)}
+
+/* ---------- Type ---------- */
+.mas-numeral{font-size:var(--mas-fs-numeral);font-weight:var(--mas-w-bold);line-height:var(--mas-lh-tight);font-variant-numeric:tabular-nums}
+.mas-display{font-size:var(--mas-fs-display);font-weight:var(--mas-w-black);line-height:var(--mas-lh-tight)}
+.mas-h1,h1{font-size:var(--mas-fs-h1);font-weight:var(--mas-w-black);line-height:var(--mas-lh-title)}
+.mas-h2,h2{font-size:var(--mas-fs-h2);font-weight:var(--mas-w-bold);line-height:var(--mas-lh-title)}
+.mas-h3,h3{font-size:var(--mas-fs-h3);font-weight:var(--mas-w-black);line-height:var(--mas-lh-title)}
+.mas-h4,h4{font-size:var(--mas-fs-h4);font-weight:var(--mas-w-bold);line-height:var(--mas-lh-title)}
+.mas-lead{font-size:var(--mas-fs-lead);font-weight:var(--mas-w-book);line-height:1.3}
+.mas-sub{font-size:var(--mas-fs-h4);font-weight:var(--mas-w-book);line-height:var(--mas-lh-title)}
+.mas-meta{font-size:var(--mas-fs-small);font-weight:var(--mas-w-light);line-height:1.6;color:var(--mas-ink-2)}
+.mas-micro{font-size:var(--mas-fs-micro);font-weight:var(--mas-w-light);color:var(--mas-ink-3)}
+.mas-muted{color:var(--mas-ink-2)}
+.mas-accent-text{color:var(--mas-accent-text,var(--mas-ink))}
+/* Spaced capitals: Latin only. Arabic never takes letter-spacing. */
+.mas-label{font-size:var(--mas-fs-small);font-weight:var(--mas-w-bold);text-transform:uppercase;letter-spacing:var(--mas-track-label);margin-inline-end:calc(var(--mas-track-label)*-1)}
+:lang(ar) .mas-label,.mas-label:lang(ar){letter-spacing:0;margin-inline-end:0}
+
+/* Echo title: the word repeated above and below, fading out. One element. */
+.mas-echo{--e:1.12em;font-size:var(--mas-fs-h1);font-weight:var(--mas-w-black);line-height:1;text-transform:uppercase;
+  letter-spacing:var(--mas-track-echo);margin-inline-end:calc(var(--mas-track-echo)*-1);
+  color:var(--mas-accent,var(--mas-ink));padding-block:calc(var(--e)*2);
+  text-shadow:0 calc(var(--e)*-1) 0 color-mix(in srgb,currentColor 45%,transparent),0 var(--e) 0 color-mix(in srgb,currentColor 45%,transparent),
+    0 calc(var(--e)*-2) 0 color-mix(in srgb,currentColor 20%,transparent),0 calc(var(--e)*2) 0 color-mix(in srgb,currentColor 20%,transparent)}
+:lang(ar) .mas-echo,.mas-echo:lang(ar){letter-spacing:0;margin-inline-end:0;--e:1.5em}
+
+/* Title block: black title, book subtitle, optional slash tab above. */
+.mas-title{display:grid;gap:2px}
+.mas-title>:first-child{font-size:var(--mas-fs-h3);font-weight:var(--mas-w-black);line-height:var(--mas-lh-title)}
+.mas-title>:nth-child(2){font-size:var(--mas-fs-h4);font-weight:var(--mas-w-book);line-height:var(--mas-lh-title)}
+.mas-tab{display:block;inline-size:clamp(48px,5.3vw,102px);aspect-ratio:102/86;background:var(--mas-accent,var(--mas-ink));
+  clip-path:polygon(48.7% 0,100% 0,51.3% 100%,0 100%);margin-block-end:var(--mas-s3)}
+
+/* ---------- Layout ---------- */
+.mas-wrap{inline-size:min(100% - var(--mas-margin)*2,var(--mas-max));margin-inline:auto}
+.mas-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--mas-gutter);row-gap:var(--mas-gutter)}
+.mas-section{padding-block:clamp(56px,9vw,160px)}
+.mas-rule{border:0;border-block-start:var(--mas-hair) solid var(--mas-line);margin:0}
+.mas-rule--strong{border-block-start-color:var(--mas-ink)}
+.mas-stack>*+*{margin-block-start:var(--mas-s4)}
+
+/* ---------- Logo ---------- */
+.mas-logo{display:block;color:var(--mas-ink);block-size:auto}
+.mas-logo--mark{inline-size:clamp(56px,5.8vw,112px)}
+.mas-logo--primary{inline-size:clamp(96px,10vw,190px)}
+.mas-logo--secondary{inline-size:clamp(128px,13vw,240px)}
+
+/* ---------- Shapes ---------- */
+/* The two primitives, at their drawn proportions. Mirror with .is-mirrored. Never rotate, never stretch. */
+.mas-blade{display:block;aspect-ratio:67.69/94.9;background:var(--mas-accent,var(--mas-ink));clip-path:polygon(19.22% 0,100% 100%,61.59% 100%,0 23.78%)}
+.mas-fin{display:block;aspect-ratio:14.97/26;background:var(--mas-accent,var(--mas-ink));clip-path:polygon(100% 0,100% 100%,0 100%)}
+.mas-a{display:block;color:var(--mas-accent,var(--mas-ink))}
+.is-mirrored{transform:scaleX(-1)}
+.is-outline{background:none!important}
+/* Corner cuts, as on the business card: top start and bottom end, at 60 degrees. --cut is the cut's height. */
+.mas-cut{--cut:clamp(28px,6vw,86px);position:relative}
+.mas-cut::before,.mas-cut::after{content:"";position:absolute;inline-size:calc(var(--cut)*var(--mas-slope));block-size:var(--cut);background:var(--mas-accent,var(--mas-ink));pointer-events:none}
+.mas-cut::before{inset-block-start:0;inset-inline-start:0;clip-path:polygon(0 0,100% 0,0 100%)}
+.mas-cut::after{inset-block-end:0;inset-inline-end:0;clip-path:polygon(100% 0,100% 100%,0 100%)}
+[dir="rtl"] .mas-cut::before{clip-path:polygon(0 0,100% 0,100% 100%)}
+[dir="rtl"] .mas-cut::after{clip-path:polygon(0 0,100% 100%,0 100%)}
+
+/* ---------- Images ---------- */
+/* Square corners, no border, no shadow. Captions are meta lines. */
+.mas-frame{display:grid;gap:var(--mas-s2)}
+.mas-frame>:is(img,video,.mas-ph){inline-size:100%;block-size:auto;object-fit:cover}
+.mas-ph{display:block;background:var(--mas-placeholder);aspect-ratio:var(--r,4/5)}
+.mas-sheet{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:var(--mas-gutter-tight)}
+.mas-row{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:var(--mas-gutter);align-items:end}
+/* Stepped row: each image starts lower than the next, as on the pose pages. */
+.mas-steps{display:grid;grid-template-columns:repeat(var(--cols,4),minmax(0,1fr));gap:var(--mas-s2);align-items:start}
+.mas-steps>*{margin-block-start:calc((var(--cols,4) - var(--i,1))*var(--step,7%))}
+
+/* ---------- Buttons [new] ---------- */
+.mas-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--mas-s3);min-block-size:52px;padding:0 var(--mas-s5);
+  border:var(--mas-hair) solid var(--mas-ink);border-radius:0;background:var(--mas-ink);color:var(--mas-ground);
+  font:inherit;font-size:1rem;font-weight:var(--mas-w-bold);line-height:1;text-decoration:none;cursor:pointer;
+  transition:background var(--mas-t-fast) var(--mas-ease),color var(--mas-t-fast) var(--mas-ease),border-color var(--mas-t-fast) var(--mas-ease)}
+.mas-btn:hover{background:transparent;color:var(--mas-ink)}
+.mas-btn--ghost{background:transparent;color:var(--mas-ink)}
+.mas-btn--ghost:hover{background:var(--mas-ink);color:var(--mas-ground)}
+/* The single accent button of a view. */
+.mas-btn--accent{background:var(--mas-accent,var(--mas-ink));border-color:var(--mas-accent,var(--mas-ink));color:var(--mas-on-accent,var(--mas-ground))}
+.mas-btn--accent:hover{background:var(--mas-ink);border-color:var(--mas-ink);color:var(--mas-ground)}
+.mas-btn[disabled],.mas-btn[aria-disabled="true"]{opacity:.35;pointer-events:none}
+.mas-link{color:inherit;text-decoration:underline;text-decoration-thickness:var(--mas-hair);text-underline-offset:.28em;transition:text-decoration-color var(--mas-t-fast) var(--mas-ease)}
+.mas-link:hover{text-decoration-thickness:var(--mas-rule)}
+
+/* ---------- Tag, panel, card [new] ---------- */
+.mas-tag{display:inline-flex;align-items:center;min-block-size:28px;padding:0 var(--mas-s3);border:var(--mas-hair) solid var(--mas-line);
+  font-size:var(--mas-fs-micro);font-weight:var(--mas-w-medium);line-height:1;color:var(--mas-ink)}
+.mas-panel{background:var(--mas-panel);padding:var(--mas-s4)}
+.mas-card{display:grid;gap:var(--mas-s3);text-decoration:none;color:inherit}
+.mas-card>.mas-ph,.mas-card>img{inline-size:100%}
+.mas-card__t{font-size:var(--mas-fs-h4);font-weight:var(--mas-w-bold);line-height:var(--mas-lh-title)}
+.mas-card__m{display:flex;justify-content:space-between;gap:var(--mas-s3);border-block-start:var(--mas-hair) solid var(--mas-line);padding-block-start:var(--mas-s2)}
+
+/* ---------- Table [2021, from the invoice] ---------- */
+.mas-table{inline-size:100%;border-collapse:collapse;font-size:1rem}
+.mas-table th{font-weight:var(--mas-w-medium);font-size:var(--mas-fs-small);text-align:center;padding:var(--mas-s3);border-block:var(--mas-hair) solid var(--mas-ink)}
+.mas-table td{padding:var(--mas-s3);text-align:center;font-weight:var(--mas-w-light)}
+.mas-table :is(th,td):first-child{text-align:start;font-weight:var(--mas-w-book)}
+.mas-table :is(th,td)+:is(th,td){border-inline-start:var(--mas-hair) solid var(--mas-ink)}
+.mas-table tfoot td{border:0;font-weight:var(--mas-w-book)}
+.mas-table tfoot tr:last-child td{font-weight:var(--mas-w-black)}
+
+/* ---------- Fields [new] ---------- */
+.mas-field{display:grid;gap:var(--mas-s2)}
+.mas-field>label{font-size:var(--mas-fs-small);font-weight:var(--mas-w-medium)}
+.mas-input{inline-size:100%;min-block-size:52px;padding:0;border:0;border-block-end:var(--mas-hair) solid var(--mas-ink);border-radius:0;
+  background:transparent;color:var(--mas-ink);font:inherit;font-size:1.0625rem}
+.mas-input::placeholder{color:var(--mas-ink-3)}
+.mas-input:focus-visible{outline:0;border-block-end-width:var(--mas-rule)}
+textarea.mas-input{padding-block:var(--mas-s3);min-block-size:120px;resize:vertical}
+
+/* ---------- Page furniture ---------- */
+/* Running meta, bottom end of every page: "Project / MA Studio" then the date. */
+.mas-run{font-size:var(--mas-fs-small);font-weight:var(--mas-w-light);line-height:1.6;color:var(--mas-ink-3);text-align:end}
+.mas-nav{display:flex;align-items:center;justify-content:space-between;gap:var(--mas-s5);padding-block:var(--mas-s4)}
+.mas-nav__links{display:flex;gap:var(--mas-s5);list-style:none;padding:0;font-size:1rem;font-weight:var(--mas-w-medium)}
+.mas-nav__links a{text-decoration:none}
+.mas-nav__links a:hover,.mas-nav__links a[aria-current]{text-decoration:underline;text-underline-offset:.4em;text-decoration-thickness:var(--mas-rule)}
+
+/* ---------- 16:9 plates (decks, covers, section openers) ---------- */
+/* Sizes inside a plate follow the plate's width, so a plate is the same picture at any size. */
+.mas-plate{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--mas-ground);color:var(--mas-ink);container-type:inline-size;
+  --m:4.48cqi}
+.mas-plate>*{position:absolute}
+.mas-plate .p-numeral{font-size:8.44cqi;font-weight:var(--mas-w-bold);line-height:1}
+.mas-plate .p-display{font-size:5.63cqi;font-weight:var(--mas-w-black);line-height:1}
+.mas-plate .p-h1{font-size:3.13cqi;font-weight:var(--mas-w-black);line-height:1.12}
+.mas-plate .p-h2{font-size:2.5cqi;font-weight:var(--mas-w-bold);line-height:1.12}
+.mas-plate .p-h3{font-size:1.88cqi;font-weight:var(--mas-w-black);line-height:1.12}
+.mas-plate .p-sub{font-size:1.56cqi;font-weight:var(--mas-w-book);line-height:1.15}
+.mas-plate .p-run{font-size:.73cqi;font-weight:var(--mas-w-light);line-height:1.6;color:var(--mas-ink-3);text-align:end;inset-inline-end:var(--m);inset-block-end:4.2%}
+.mas-plate .p-echo{font-size:3.13cqi}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

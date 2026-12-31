@@ -1,0 +1,152 @@
+/* MA Creative Studio — design tokens
+   Version 1.0.0 (approved by Majid, 2026-12-13). Source identity: Brand Guideline v0.1, July 2021.
+   Link this file, never paste its values. Prefix: --mas-
+   Each token is marked [2021] (taken from the original files) or [new] (added to make
+   the identity work on screens; approved with v1.0). */
+
+/* ---------- Faces ---------- */
+/* Web faces (open licence, self-hosted). */
+@font-face{font-family:"DM Sans";src:url("fonts/DMSans-latin-normal.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:swap;
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"DM Sans";src:url("fonts/DMSans-latin-italic.woff2") format("woff2");font-weight:100 1000;font-style:italic;font-display:swap;
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Noto Sans Arabic";src:url("fonts/NotoSansArabic-arabic-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+
+/* The 2021 faces, read from this computer only (never served). Used by the
+   "original type" preview so the two can be compared side by side. */
+@font-face{font-family:"MAS Original";src:local("CircularStd-Book");font-weight:100 450}
+@font-face{font-family:"MAS Original";src:local("CircularStd-Medium");font-weight:451 599}
+@font-face{font-family:"MAS Original";src:local("CircularStd-Bold");font-weight:600 799}
+@font-face{font-family:"MAS Original";src:local("CircularStd-Black");font-weight:800 1000}
+@font-face{font-family:"MAS Original Arabic";src:local("MyriadArabic-Regular"),local("Myriad Arabic");font-weight:100 599;
+  unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"MAS Original Arabic";src:local("MyriadArabic-Bold"),local("Myriad Arabic Bold");font-weight:600 1000;
+  unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
+
+:root{
+  /* ---------- Colour: primary [2021] ---------- */
+  --mas-black:#000000;
+  --mas-white:#FFFFFF;
+
+  /* ---------- Colour: neutrals ---------- */
+  --mas-ink-print:#231F20;   /* [2021] text black on stationery */
+  --mas-grey-700:#4D4D4D;    /* [new]  muted text on white */
+  --mas-grey-500:#767676;    /* [new]  faint text, passes 4.5:1 on black and on white */
+  --mas-grey-400:#B3B3B3;    /* [2021] image placeholder, muted text on black */
+  --mas-grey-300:#CCCBCB;    /* [2021] construction lines */
+  --mas-grey-100:#F5F5F5;    /* [2021] invoice panels */
+  --mas-grey-900:#121212;    /* [new]  panel on black */
+
+  /* ---------- Colour: secondary [2021] ----------
+     Used very minimally. Never together: one per piece. */
+  --mas-cyan:#06FCE9;
+  --mas-blue:#0600FF;
+  --mas-red:#E42320;
+
+  /* ---------- Shape [2021] ---------- */
+  --mas-angle:60deg;         /* every diagonal in the identity */
+  --mas-slope:.57735;        /* 1 / tan(60deg): horizontal run per unit of height */
+  --mas-radius:0;            /* no rounded corners, anywhere */
+
+  /* ---------- Lines ---------- */
+  --mas-hair:1px;            /* [2021] rules on stationery and mood boards */
+  --mas-rule:2px;            /* [new]  emphasis rule */
+
+  /* ---------- Type ---------- */
+  --mas-font:"DM Sans","Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mas-w-light:300;         /* [2021] meta lines, small print */
+  --mas-w-book:400;          /* [2021] body, subtitles */
+  --mas-w-medium:500;        /* [2021] table heads */
+  --mas-w-bold:700;          /* [2021] numerals, block titles */
+  --mas-w-black:900;         /* [2021] titles */
+
+  /* Scale [2021]: the deck's sizes at 1920 wide, made fluid for screens. */
+  --mas-fs-numeral:clamp(4.5rem,8.44vw,10.125rem);   /* 162 */
+  --mas-fs-display:clamp(2.75rem,5.63vw,6.75rem);    /* 108 */
+  --mas-fs-h1:clamp(2.125rem,3.13vw,3.75rem);        /* 60 */
+  --mas-fs-h2:clamp(1.75rem,2.5vw,3rem);             /* 48 */
+  --mas-fs-h3:clamp(1.5rem,1.88vw,2.25rem);          /* 36 */
+  --mas-fs-h4:clamp(1.25rem,1.56vw,1.875rem);        /* 30 */
+  --mas-fs-lead:clamp(1.125rem,1.25vw,1.5rem);       /* 24 */
+  --mas-fs-body:1.0625rem;                           /* [new] 17, reading size on screens */
+  --mas-fs-small:.875rem;                            /* 14, meta */
+  --mas-fs-micro:.75rem;                             /* [new] 12 */
+  --mas-lh-tight:1.02;
+  --mas-lh-title:1.12;
+  --mas-lh-body:1.5;
+  --mas-track-label:.5em;    /* [2021] spaced capitals ("MOOD BOARD"); Latin only */
+  --mas-track-echo:.62em;    /* [2021] echo titles; Latin only */
+
+  /* ---------- Space ---------- */
+  --mas-s1:4px; --mas-s2:8px; --mas-s3:16px; --mas-s4:24px; --mas-s5:32px;
+  --mas-s6:48px; --mas-s7:64px; --mas-s8:96px; --mas-s9:128px; --mas-s10:192px;
+  --mas-margin:clamp(20px,4.48vw,86px);      /* [2021] 86 on a 1920 page */
+  --mas-gutter:clamp(16px,2.5vw,48px);       /* [2021] 48 between images */
+  --mas-gutter-tight:4px;                    /* [2021] contact-sheet gap */
+  --mas-max:1748px;                          /* [2021] 1920 minus two margins */
+
+  /* ---------- Motion [new] ---------- */
+  --mas-ease:cubic-bezier(.2,0,0,1);
+  --mas-t-fast:160ms; --mas-t:320ms; --mas-t-slow:640ms;
+
+  /* ---------- Semantic set: black ground (default) ---------- */
+  --mas-ground:var(--mas-black);
+  --mas-ink:var(--mas-white);
+  --mas-ink-2:var(--mas-grey-400);
+  --mas-ink-3:var(--mas-grey-500);
+  --mas-panel:var(--mas-grey-900);
+  --mas-line:rgba(255,255,255,.2);
+  --mas-placeholder:#2A2A2A;
+  color-scheme:dark;
+  /* Accent tokens are empty until a piece chooses one. Read them with a fallback:
+     var(--mas-accent, var(--mas-ink)) · var(--mas-on-accent, var(--mas-ground))
+     var(--mas-accent-text, var(--mas-ink)) */
+}
+
+/* White ground */
+.mas-light,[data-mas-mode="light"]{
+  --mas-ground:var(--mas-white);
+  --mas-ink:var(--mas-black);
+  --mas-ink-2:var(--mas-grey-700);
+  --mas-ink-3:var(--mas-grey-500);
+  --mas-panel:var(--mas-grey-100);
+  --mas-line:rgba(0,0,0,.16);
+  --mas-placeholder:var(--mas-grey-400);
+  color-scheme:light;
+}
+/* Black ground, for a black block inside a white page */
+.mas-dark,[data-mas-mode="dark"]{
+  --mas-ground:var(--mas-black);
+  --mas-ink:var(--mas-white);
+  --mas-ink-2:var(--mas-grey-400);
+  --mas-ink-3:var(--mas-grey-500);
+  --mas-panel:var(--mas-grey-900);
+  --mas-line:rgba(255,255,255,.2);
+  --mas-placeholder:#2A2A2A;
+  color-scheme:dark;
+}
+
+/* One accent per piece. Set it once, on the piece's root.
+   --mas-accent       shapes, large type, the one main button
+   --mas-on-accent    text that sits on the accent
+   --mas-accent-text  the accent as small text, only where it stays readable:
+                      cyan on black, blue on white, red on both. Elsewhere it is ink. */
+[data-mas-accent="cyan"]{--mas-accent:var(--mas-cyan);--mas-on-accent:var(--mas-black);--mas-accent-text:var(--mas-cyan)}
+[data-mas-accent="blue"]{--mas-accent:var(--mas-blue);--mas-on-accent:var(--mas-white);--mas-accent-text:var(--mas-ink)}
+[data-mas-accent="red"]{--mas-accent:var(--mas-red);--mas-on-accent:var(--mas-white);--mas-accent-text:var(--mas-red)}
+:is(.mas-light,[data-mas-mode="light"])[data-mas-accent="cyan"],
+:is(.mas-light,[data-mas-mode="light"]) [data-mas-accent="cyan"],
+[data-mas-accent="cyan"] :is(.mas-light,[data-mas-mode="light"]){--mas-accent-text:var(--mas-black)}
+:is(.mas-light,[data-mas-mode="light"])[data-mas-accent="blue"],
+:is(.mas-light,[data-mas-mode="light"]) [data-mas-accent="blue"],
+[data-mas-accent="blue"] :is(.mas-light,[data-mas-mode="light"]){--mas-accent-text:var(--mas-blue)}
+[data-mas-accent="cyan"] :is(.mas-dark,[data-mas-mode="dark"]){--mas-accent-text:var(--mas-cyan)}
+[data-mas-accent="blue"] :is(.mas-dark,[data-mas-mode="dark"]){--mas-accent-text:var(--mas-white)}
+
+/* Original type preview (this computer only). */
+[data-mas-type="original"]{--mas-font:"MAS Original","MAS Original Arabic","DM Sans","Noto Sans Arabic",system-ui,sans-serif}
+
+@media (prefers-reduced-motion:reduce){
+  :root{--mas-t-fast:0ms;--mas-t:0ms;--mas-t-slow:0ms}
+}
