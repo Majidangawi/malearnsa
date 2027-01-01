@@ -15,9 +15,9 @@ h3{font-size:1.25rem;font-weight:700;line-height:1.6}
 section{padding-block:clamp(72px,10vw,144px)}
 
 .top{display:flex;align-items:center;justify-content:space-between;padding-block:24px}
-.top .name{display:flex;align-items:baseline;gap:10px;font-size:1.75rem;font-weight:900;line-height:1.4;text-decoration:none}
-.top .name span{font-size:1.125rem;font-weight:400}
-.top img{inline-size:52px;filter:invert(1)}
+.top .name{display:block;line-height:0}
+.top .name img{block-size:48px;inline-size:auto}
+.top>img{inline-size:52px;filter:invert(1)}
 
 /* Hero: the copy, and a small tethered session that fires when you press */
 .hero{padding-block:clamp(16px,3vw,40px) clamp(72px,9vw,120px);display:grid;gap:48px}
