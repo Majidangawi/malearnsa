@@ -31,6 +31,21 @@
   }
 })();
 
+/* The film: plays once without sound when it comes into view; the button starts it again with sound and the player controls. */
+(function () {
+  var v = document.getElementById('film-v'), b = document.getElementById('film-b'), loud = false;
+  if (!v || !b) return;
+  function go() { var p = v.play(); if (p) p.catch(function () {}); }
+  b.addEventListener('click', function () {
+    loud = true; v.controls = true; v.muted = false; v.currentTime = 0; go(); b.textContent = 'شغّله من البداية';
+  });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (e) {   // pauses when it leaves the screen; never restarts one that finished or that the visitor controls
+    if (loud) { if (!e[0].isIntersecting) v.pause(); return; }
+    if (e[0].isIntersecting && !v.ended) go(); else v.pause();
+  }, { threshold: .5 }).observe(v);
+})();
+
 /* Visit counting, on the real site only (same ids as the home page). */
 if (location.hostname === 'malearnsa.com') {
   window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); }; gtag('js', new Date()); gtag('config', 'G-TZ9839RVDJ');

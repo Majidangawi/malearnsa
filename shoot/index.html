@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="preload" as="image" href="img/frame-1.webp">
   <link rel="stylesheet" href="mas.css">
-  <link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="landing.css?v=3">
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Shoot", "alternateName": "شوت", "operatingSystem": "macOS 13 or later", "applicationCategory": "MultimediaApplication", "inLanguage": "ar", "url": "https://malearnsa.com/shoot/", "description": "تطبيق للـ Mac يصوّر بصوتك مع Capture One و Lightroom Classic.", "offers": {"@type": "Offer", "price": "75", "priceCurrency": "SAR", "url": "https://checkout.malearnsa.com/shoot/checkout.html", "availability": "https://schema.org/InStock"}, "creator": {"@type": "Person", "name": "Majid Angawi"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أقدر أجرّبه قبل ما أشتري؟", "acceptedAnswer": {"@type": "Answer", "text": "إيه. حمّله وصوّر 30 صورة مجانًا. إذا ناسبك، اشتري المفتاح والصقه في نفس التطبيق."}}, {"@type": "Question", "name": "يشتغل مع كاميرتي؟", "acceptedAnswer": {"@type": "Answer", "text": "إذا تقدر تصوّر بكاميرتك من داخل Capture One أو Lightroom Classic، شوت بيشتغل معها. جرّبناه على Nikon Z 7. والأضمن إنك تجرّبه على كاميرتك أول."}}, {"@type": "Question", "name": "فيه نسخة Windows؟", "acceptedAnswer": {"@type": "Answer", "text": "لسه. النسخة الحالية للـ Mac بس."}}, {"@type": "Question", "name": "أقدر أقول الأوامر بالعربي؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، الأوامر بالإنجليزي. واجهة التطبيق كلها بالعربي."}}, {"@type": "Question", "name": "ليش يطلب إذن الضغط على الاختصار؟", "acceptedAnswer": {"@type": "Answer", "text": "عشان يفتح برنامج التصوير ويضغط زره بدالك. ما نستخدم الإذن لأي شي ثاني."}}, {"@type": "Question", "name": "طلب مني أفعّل الإملاء، إيش أسوي؟", "acceptedAnswer": {"@type": "Answer", "text": "فعّل الإملاء بالإنجليزي من إعدادات لوحة المفاتيح في جهازك، وارجع شغّل شوت. بعض الأجهزة تحتاجها عشان تفهم الكلمة بدون إنترنت."}}, {"@type": "Question", "name": "لو غيّرت جهازي، أشتريه مرة ثانية؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. استخدم نفس المفتاح مع نفس البريد."}}]}]</script>
 </head>
 <body>
@@ -49,6 +49,16 @@
     <p class="small">الصور من أعمال ماجد عنقاوي.</p>
   </div>
 </div>
+
+<section class="film" id="film">
+  <div class="wrap">
+    <h2>شوت في 30 ثانية</h2>
+    <div class="screen">
+      <video id="film-v" width="1080" height="1350" poster="film/poster.webp" preload="none" muted playsinline aria-label="فيلم قصير عن تطبيق شوت: تصوّر بصوتك والكاميرا في مكانها"><source src="film/shoot-film.mp4" type="video/mp4"></video>
+    </div>
+    <button class="mas-btn mas-btn--ghost" id="film-b" type="button">شغّله بالصوت</button>
+  </div>
+</section>
 
 <section class="set">
   <picture><source media="(max-width:700px)" srcset="img/set-1000.webp"><img src="img/set-2000.webp" width="2000" height="1333" loading="lazy" alt="موقع تصوير، والكاميرا موصولة بلابتوب مفتوح عليه برنامج التصوير"></picture>
@@ -146,6 +156,6 @@
   <p>وثيقة العمل الحر: <bdi>FL-163949047</bdi></p>
   <nav aria-label="السياسات"><a href="/refund-policy.html">سياسة الاسترجاع</a><a href="/privacy-policy.html">الخصوصية</a><a href="mailto:support@malearnsa.com" class="in">support@malearnsa.com</a></nav>
 </footer>
-<script src="landing.js" defer></script>
+<script src="landing.js?v=3" defer></script>
 </body>
 </html>
