@@ -115,13 +115,13 @@
         <p class="number" dir="ltr">FL-163949047</p>
       </div>
     </div>
-    <a class="ma-footer-license-card" href="https://malearnsa.com/brand_assets/SCBC-Certificate-2026.pdf" target="_blank" rel="noopener">
+    <div class="ma-footer-license-card is-text">
       <img src="https://malearnsa.com/brand_assets/SCBC.png" alt="SCBC">
       <div class="info">
         <p class="label">رقم الترخيص</p>
-        <p class="number">0000276647</p>
+        <p class="number" dir="ltr">0000276647</p>
       </div>
-    </a>
+    </div>
   </div>
 
   <!-- Bottom strip: copyright + contact -->
