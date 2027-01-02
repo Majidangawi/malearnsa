@@ -108,13 +108,15 @@
 
   <!-- Trust row: government licenses -->
   <div class="ma-footer-trust ma-footer-anim">
-    <a class="ma-footer-license-card" href="https://malearnsa.com/brand_assets/Freelance-certificate-2026.pdf" target="_blank" rel="noopener">
+    <div class="ma-footer-license-card is-text">
       <img src="https://malearnsa.com/brand_assets/Freelance.jpg" alt="وثيقة العمل الحر">
       <div class="info">
         <p class="label">رقم الوثيقة</p>
-        <p class="number">FL-163949047</p>
+        <p class="number" dir="ltr">FL-163949047</p>
+        <p class="detail">تنتهي في 31 ديسمبر 2027</p>
+        <p class="detail">وزارة الموارد البشرية والتنمية الاجتماعية</p>
       </div>
-    </a>
+    </div>
     <a class="ma-footer-license-card" href="https://malearnsa.com/brand_assets/SCBC-Certificate-2026.pdf" target="_blank" rel="noopener">
       <img src="https://malearnsa.com/brand_assets/SCBC.png" alt="SCBC">
       <div class="info">
