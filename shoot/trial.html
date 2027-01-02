@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-mas-mode="dark" data-mas-accent="red">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>جرّب شوت مجانًا | Shoot</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="mas.css">
+  <link rel="stylesheet" href="landing.css?v=3">
+  <link rel="stylesheet" href="trial.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="name" href="./"><img src="logo.svg" alt="شوت Shoot" width="112" height="48"></a>
+  <img src="mark.svg" alt="MA" width="52" height="24">
+</header>
+
+<main class="wrap trial">
+  <h1>جرّب شوت مجانًا</h1>
+  <p class="lead">اكتب اسمك وبريدك، ونرسل لك رابط التحميل. معك 30 صورة مجانًا، وما تحتاج بطاقة.</p>
+  <form id="trial-form" novalidate>
+    <div class="mas-field">
+      <label for="name">الاسم</label>
+      <input class="mas-input" id="name" name="name" type="text" autocomplete="name" maxlength="60" required aria-describedby="name-err">
+      <p class="err" id="name-err" role="alert"></p>
+    </div>
+    <div class="mas-field">
+      <label for="email">البريد الإلكتروني</label>
+      <input class="mas-input" id="email" name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" maxlength="254" required aria-describedby="email-err">
+      <p class="err" id="email-err" role="alert"></p>
+    </div>
+    <div class="trap" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <label class="tick"><input type="checkbox" id="marketing" name="marketing"> <span>أوافق توصلني أخبار وعروض شوت ومجتمع صُنّاع الإلهام على بريدي. اختياري، وتقدر تلغيه متى ما تبغى.</span></label>
+    <button class="mas-btn mas-btn--accent" id="send" type="submit">أرسل لي رابط التحميل</button>
+    <p class="err" id="form-err" role="alert"></p>
+    <p class="small">نحتاج اسمك وبريدك عشان نرسل لك الرابط ونعرف عدد اللي جرّبوا التطبيق. تنحفظ بياناتك عند <span class="in">MA Learn</span> في خدمات <span class="in">Google</span> خارج المملكة، وتقدر تطلب نسخة منها أو حذفها على <a href="mailto:support@malearnsa.com" class="in">support@malearnsa.com</a>. التفاصيل في <a href="/privacy-policy.html">سياسة الخصوصية</a>.</p>
+  </form>
+  <noscript><p class="lead">الصفحة تحتاج <span class="in">JavaScript</span>. راسلنا على <span class="in">support@malearnsa.com</span> ونرسل لك الرابط.</p></noscript>
+</main>
+
+<footer class="wrap foot small">
+  <p class="maker"><img src="community.svg" width="42" height="26" alt=""><a href="https://malearnsa.com/">من منتجات مجتمع صُنّاع الإلهام</a></p>
+  <p>وثيقة العمل الحر: <bdi>FL-163949047</bdi></p>
+  <nav aria-label="السياسات"><a href="/refund-policy.html">سياسة الاسترجاع</a><a href="/privacy-policy.html">الخصوصية</a><a href="mailto:support@malearnsa.com" class="in">support@malearnsa.com</a></nav>
+</footer>
+<script src="trial.js" defer></script>
+<!-- Saudi Business Center e-commerce verification seal: floats on wide screens, sits below the content on phones so it never covers a button -->
+<style>.sbc-seal-frame { color-scheme: light; } @media (max-width: 1023px) { .sbc-verify-seal { text-align: center; padding: 16px 0 24px; } }</style>
+<div class="sbc-verify-seal" data-token="QXlOTHJQT0NWU25za0RVUDhhQWREUT09" data-position="bottom-left"></div>
+<script>if (window.innerWidth < 1024) document.querySelector(".sbc-verify-seal").removeAttribute("data-position");</script>
+<script src="https://eauthenticate.saudibusiness.gov.sa/EAuthSealApi/seal.js" async></script>
+</body>
+</html>

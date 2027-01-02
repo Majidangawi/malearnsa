@@ -1,0 +1,17 @@
+/* The free trial: trial.html (the form) and thanks.html (the download). Uses mas.css and landing.css. */
+[hidden]{display:none!important}
+.trial{padding-block:clamp(24px,5vw,72px) clamp(72px,9vw,120px)}
+.trial>*{max-inline-size:600px}
+.trial h1{font-size:clamp(2.25rem,4.6vw,3.5rem);line-height:1.35;margin-block-end:16px}
+.trial form{display:grid;gap:28px;margin-block-start:40px}
+.trial .mas-btn{justify-self:start;cursor:pointer;font-family:inherit}
+.trial .err{color:#FF6B66;font-size:.9375rem;line-height:1.7}
+.trial .err:empty{display:none}
+.trial [aria-invalid="true"]{border-block-end-color:#FF6B66}
+.trial input[dir="ltr"]{text-align:right}
+.tick{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;line-height:1.9;cursor:pointer}
+.tick input{inline-size:20px;block-size:20px;margin-block-start:6px;accent-color:var(--mas-red)}
+.trap{position:absolute;inset-inline-start:-9999px;block-size:1px;inline-size:1px;overflow:hidden}
+.trial .small a{color:inherit;text-underline-offset:.3em}
+.trial .steps h2{font-size:1.25rem;line-height:1.6}
+@media (max-width:480px){.trial .mas-btn{inline-size:100%}}
