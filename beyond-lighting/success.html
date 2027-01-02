@@ -222,5 +222,10 @@
   });
 </script>
 
+<!-- Saudi Business Center e-commerce verification seal: floats on wide screens, sits below the content on phones so it never covers a button -->
+<style>@media (max-width: 1023px) { .sbc-verify-seal { text-align: center; padding: 16px 0 24px; } }</style>
+<div class="sbc-verify-seal" data-token="QXlOTHJQT0NWU25za0RVUDhhQWREUT09" data-position="bottom-left"></div>
+<script>if (window.innerWidth < 1024) document.querySelector(".sbc-verify-seal").removeAttribute("data-position");</script>
+<script src="https://eauthenticate.saudibusiness.gov.sa/EAuthSealApi/seal.js" async></script>
 </body>
 </html>
