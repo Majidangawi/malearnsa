@@ -165,8 +165,6 @@
 .ma-footer-license-card .info .number { font-size: 0.72rem; font-weight: 700; color: #222; font-family: Arial, sans-serif; letter-spacing: 0.5px; line-height: 1; margin: 0; }
 .ma-footer-license-card.is-text:hover { transform: none; box-shadow: none; }
 .ma-footer-license-card.is-text .number { text-align: right; }
-.ma-footer-license-card .info .detail { font-size: 0.66rem; color: #555; font-family: Cairo, Arial, sans-serif; line-height: 1.5; margin: 4px 0 0; }
-.ma-footer-license-card .info .detail + .detail { margin-top: 0; }
 
 /* ── Bottom strip: copyright + contact, centered ── */
 .ma-footer-bottom {

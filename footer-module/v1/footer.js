@@ -113,8 +113,6 @@
       <div class="info">
         <p class="label">رقم الوثيقة</p>
         <p class="number" dir="ltr">FL-163949047</p>
-        <p class="detail">تنتهي في 31 ديسمبر 2027</p>
-        <p class="detail">وزارة الموارد البشرية والتنمية الاجتماعية</p>
       </div>
     </div>
     <a class="ma-footer-license-card" href="https://malearnsa.com/brand_assets/SCBC-Certificate-2026.pdf" target="_blank" rel="noopener">
